@@ -512,7 +512,7 @@ v.erase(remove(v.begin(), v.end(), 5), v.end());
 
 ## 9. Ссылка на Git-репозиторий
 
-**Репозиторий:** https://github.com/nikitaavdeev07-arch/lr13-Algorithms-and-data-structures-
+**Репозиторий:** https://github.com/nikitaavdeev07-arch/lr15-Algorithms-and-data-structures-
 
 **Файлы проекта:**
 - `Project1/Project1.cpp` — исходный код лабораторной работы №15
